@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+## 📚 Preguntas y Respuestas sobre las Tecnologías
 
-## Getting Started
+### 1. ¿Qué ventajas tiene usar React frente a trabajar solo con JavaScript puro para interfaces web?
 
-First, run the development server:
+- **Componentes reutilizables**: Puedes crear una vez y usar muchas veces (como el componente `Square` del triqui)
+- **Manejo automático del DOM**: React actualiza automáticamente lo que ve el usuario cuando cambian los datos
+- **Código más organizado**: En lugar de tener todo mezclado, divides tu código en piezas pequeñas y manejables
+- **Estado fácil de manejar**: Con `useState` puedes controlar qué información cambia sin complicarte
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### 2. ¿Qué beneficios ofrece Next.js al trabajar sobre React?
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Configuración automática**: No tienes que configurar nada, funciona de inmediato
+- **Rutas automáticas**: Solo creas carpetas y archivos, y Next.js crea las URLs automáticamente
+- **Mejor rendimiento**: Las páginas cargan más rápido
+- **Fácil de desplegar**: Subir tu proyecto a internet es muy sencillo
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### 3. ¿Qué significa que Next.js tenga un App Router y por qué se recomienda usarlo?
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **App Router** es la nueva forma de organizar las páginas en Next.js
+- **Más intuitivo**: Las carpetas = URLs de tu sitio web
+- **Más poderoso**: Permite hacer cosas más avanzadas de manera sencilla
+- **Es el futuro**: Es la versión más nueva y la que se va a seguir desarrollando
 
-## Learn More
+### 4. ¿Qué diferencia hay entre client components y server components en Next.js?
 
-To learn more about Next.js, take a look at the following resources:
+- **Server Components**: Se ejecutan en el servidor (más rápidos, pero no pueden ser interactivos)
+- **Client Components**: Se ejecutan en el navegador (pueden tener botones, clicks, estados)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 5. ¿Por qué crees que en desarrollo profesional se usan repositorios públicos o privados en GitHub en lugar de solo trabajar en carpetas locales?
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Trabajo en equipo**: Varios programadores pueden trabajar en el mismo proyecto sin pisarse
+- **Historial de cambios**: Puedes ver qué cambió, cuándo y quién lo cambió
+- **Backup automático**: Tu código está seguro en la nube, no se pierde si se daña tu computadora
+- **Colaboración**: Otros pueden revisar tu código y sugerir mejoras
+- **Despliegue**: Puedes conectar GitHub con servicios que publican tu sitio web automáticamente
